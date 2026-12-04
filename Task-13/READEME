@@ -1,0 +1,57 @@
+# Hotel Booking Data Analysis
+
+## Overview
+This project analyzes hotel booking data using Python. It focuses on missing value handling, guest details, booking cancellations, and outlier detection.
+
+## Dataset
+- File: `hotel_bookings.csv`
+- Country
+- Agent
+- Company
+- Adults
+- Children
+- Babies
+- Lead Time
+- ADR
+- Hotel Type
+
+## Objectives
+- Clean missing values in categorical columns.
+- Calculate total length of stay.
+- Calculate total guest headcount.
+- Find cancellation percentages for City Hotel and Resort Hotel.
+- Detect outliers in lead time and ADR.
+
+## Data Preprocessing
+- Replace missing categorical values with "Unknown".
+- Create total nights column.
+- Create total guests column.
+- Identify outliers using the IQR method.
+
+## Analysis
+- City Hotel vs Resort Hotel cancellation rates.
+- Lead time outlier analysis.
+- Average Daily Rate (ADR) outlier analysis.
+
+## Visualizations
+- Box plot for lead time.
+- Box plot for ADR.
+
+## Tools and Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Google Colab / VS Code
+
+## Output
+- Cleaned hotel booking dataset.
+- Total length of stay.
+- Total guest headcount.
+- Cancellation percentage report.
+- Outlier detection results.
+
+## Conclusion
+This project helps understand hotel booking patterns, cancellation rates, guest information, and unusual booking values through data analysis.
+
