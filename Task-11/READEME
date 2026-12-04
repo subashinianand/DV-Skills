@@ -1,0 +1,48 @@
+# Automobile Data Analysis
+
+## Overview
+This project focuses on cleaning and analyzing automobile data using Python. It handles missing values, converts data types, creates new features, and generates statistical summaries.
+
+## Dataset
+- File: `Automobile_data.csv`
+- Horsepower
+- Peak RPM
+- Price
+- Bore
+- Stroke
+- Body Style
+- Engine Location
+- Curb Weight
+- City MPG
+- Highway MPG
+
+## Objectives
+- Replace invalid values (?) with NaN.
+- Handle missing values using category medians.
+- Convert columns into numeric types.
+- Create new features.
+- Generate statistical summaries.
+
+## Feature Engineering
+- Power-to-Weight Ratio
+- Combined MPG (Average Fuel Consumption)
+
+## Data Analysis
+- Statistical summary by body style.
+- Statistical summary by engine location.
+- Compare average price, horsepower, and fuel consumption.
+
+## Tools and Technologies
+- Python
+- Pandas
+- NumPy
+- Google Colab / VS Code
+
+## Output
+- Cleaned automobile dataset.
+- New features created successfully.
+- Statistical summaries generated.
+- Cleaned dataset saved as `cleaned_automobile_data.csv`.
+
+## Conclusion
+This project helps understand automobile data by performing data cleaning, feature engineering, and statistical analysis.
