@@ -1,0 +1,85 @@
+# Hotel Booking Revenue Management Analysis
+
+## 1. Overview
+This project analyzes hotel booking data to understand reservation cancellations, monthly arrival trends, and Average Daily Rate (ADR) fluctuations. It helps identify peak seasons and supports better revenue management decisions.
+
+## 2. Dataset
+**Dataset Name:** `hotel_bookings.csv`
+
+Important columns used:
+- `hotel` – Hotel type (City Hotel or Resort Hotel)
+- `market_segment` – Booking market segment
+- `is_canceled` – Booking cancellation status
+- `arrival_date_month` – Guest arrival month
+- `adr` – Average Daily Rate
+- `lead_time` – Number of days between booking and arrival
+
+## 3. Objectives
+- Compare booking cancellation rates across market segments and hotel types.
+- Analyze monthly hotel arrival trends.
+- Identify ADR fluctuations and peak seasons.
+- Compare lead-time distributions for canceled and non-canceled reservations.
+- Prepare an executive revenue management report.
+- Recommend strategies for overbooking protection and pricing optimization.
+
+## 4. Data Preprocessing
+- Load the hotel booking dataset using Pandas.
+- Handle missing values in categorical columns.
+- Convert numerical columns into appropriate data types.
+- Prepare booking status for cancellation analysis.
+- Arrange arrival months in calendar order.
+
+## 5. Exploratory Data Analysis (EDA)
+The analysis examines:
+- Booking cancellations by market segment.
+- Cancellation percentages by hotel type.
+- Monthly booking and arrival patterns.
+- Average Daily Rate (ADR) changes.
+- Lead-time differences between canceled and non-canceled reservations.
+
+## 6. Data Visualization
+The following charts are generated:
+
+1. **Comparative Bar Chart:** Displays cancellation rates across market segments and hotel types.
+2. **Monthly Line Chart:** Shows monthly arrival trends and ADR fluctuations.
+3. **Box Plot:** Compares lead-time distributions for canceled and non-canceled bookings.
+
+## 7. Revenue Management Recommendations
+
+### Overbooking Protection
+- Monitor cancellation rates for each hotel type and market segment.
+- Use historical booking data to forecast cancellations.
+- Apply controlled overbooking based on reliable forecasts and room availability.
+- Maintain backup accommodation plans to protect guest satisfaction.
+
+### Pricing Optimization
+- Increase room prices carefully during high-demand seasons.
+- Provide suitable promotional offers during low-demand periods.
+- Monitor ADR and booking demand regularly.
+- Review competitor pricing before making adjustments.
+
+### Booking Management
+- Monitor reservations with long lead times.
+- Review cancellation policies for high-cancellation segments.
+- Encourage confirmed reservations through suitable booking policies.
+
+## 8. Tools and Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Google Colab / VS Code
+
+## 9. Project Outputs
+The project generates:
+
+- `cancellation_rates.png`
+- `monthly_arrival_adr.png`
+- `lead_time_boxplot.png`
+- `Executive_Revenue_Management_Report.txt`
+
+## 10. Conclusion
+This project provides useful insights into hotel booking cancellations, monthly arrival trends, and pricing fluctuations. 
+The visualizations and executive report help hotel management improve booking strategies, reduce cancellation-related risks, optimize room pricing, and increase revenue.
+
