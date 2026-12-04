@@ -1,0 +1,41 @@
+# Real Estate Data Analysis
+
+## Overview
+This project analyzes real estate data to understand house prices, property grades, waterfront status, and geographical locations.
+
+## Dataset
+- File: `kc_house_data.csv`
+- House price
+- Living area
+- Property grade
+- Waterfront status
+- Latitude and Longitude
+
+## Objectives
+- Analyze living area vs house price.
+- Compare prices across property grades.
+- Analyze waterfront and non-waterfront properties.
+- Identify high-value locations.
+
+## Visualizations
+1. Scatter plot with regression trend line.
+2. Box plot for property grades.
+3. Box plot for waterfront status.
+4. Geographic scatter heatmap based on house prices.
+
+## Tools and Technologies
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- Google Colab / VS Code
+
+## Results
+- Identified the relationship between living area and price.
+- Compared property prices based on grades and waterfront status.
+- Visualized geographical house price distribution.
+- Identified high-value location clusters.
+
+## Conclusion
+This project helps understand real estate price patterns and identify potentially valuable property locations through data analysis.
+
