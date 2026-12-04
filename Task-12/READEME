@@ -1,0 +1,51 @@
+# Automotive Data Analysis
+
+## Overview
+This project analyzes automobile data to understand vehicle prices, horsepower, engine size, fuel efficiency, and market positioning.
+
+## Dataset
+- File: `Automobile_data.csv`
+- Horsepower
+- Engine Size
+- Price
+- City MPG
+- Highway MPG
+- Body Style
+- Curb Weight
+
+## Objectives
+- Analyze Horsepower vs Price.
+- Compare Engine Size vs City MPG.
+- Study price distribution across different body styles.
+- Generate a correlation heatmap.
+- Prepare a competitive market positioning report.
+
+## Visualizations
+1. Scatter plot – Horsepower vs Price.
+2. Scatter plot – Engine Size vs City MPG.
+3. Box plot – Price across Body Styles.
+4. Correlation Heatmap – Technical Specifications.
+
+## Market Analysis
+- Compare vehicle prices.
+- Identify budget, mid-range, and premium vehicles.
+- Analyze vehicle performance and fuel efficiency.
+- Compare different body styles.
+
+## Tools and Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Google Colab / VS Code
+
+## Output
+- Automobile data visualizations.
+- Correlation heatmap.
+- Market positioning report.
+- Cleaned automobile dataset.
+- Automotive market summary CSV file.
+
+## Conclusion
+This project helps automotive product planners understand vehicle pricing, performance, fuel efficiency, and competitive market positioning through data analysis.
